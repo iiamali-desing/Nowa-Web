@@ -1,0 +1,215 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#050505;
+    color:white;
+}
+
+
+/* Üst Menü */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 10%;
+}
+
+header h1{
+    color:#00f7ff;
+    font-size:35px;
+}
+
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00f7ff;
+}
+
+
+/* Ana bölüm */
+
+.hero{
+    height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+
+.hero h2{
+    font-size:50px;
+    max-width:900px;
+}
+
+
+.hero p{
+    font-size:20px;
+    margin:25px;
+    color:#ccc;
+}
+
+
+button{
+    background:#00f7ff;
+    color:#000;
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+
+button:hover{
+    transform:scale(1.1);
+}
+
+
+
+/* Hizmetler */
+
+section{
+    padding:80px 10%;
+    text-align:center;
+}
+
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:40px;
+}
+
+
+.card{
+    background:#111;
+    padding:30px;
+    width:280px;
+    border-radius:20px;
+    transition:.3s;
+}
+
+
+.card:hover{
+    transform:translateY(-10px);
+    background:#151515;
+}
+
+
+
+/* Form */
+
+form{
+    max-width:400px;
+    margin:40px auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+
+input{
+    padding:15px;
+    border-radius:10px;
+    border:none;
+}
+
+
+
+/* Alt */
+
+footer{
+    background:#111;
+    padding:30px;
+    text-align:center;
+}
+.hero{
+    background:
+    linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.9)),
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+
+    background-size:cover;
+    background-position:center;
+}
+
+
+.hero h2{
+    animation: yazı 1.5s ease;
+}
+
+
+@keyframes yazı{
+
+from{
+    opacity:0;
+    transform:translateY(40px);
+}
+
+to{
+    opacity:1;
+    transform:translateY(0);
+}
+
+}
+.logo{
+
+font-size:35px;
+font-weight:bold;
+color:white;
+
+}
+
+
+.logo span{
+
+color:#00f7ff;
+
+}
+.card{
+    animation: yukari 0.8s ease;
+}
+
+
+@keyframes yukari{
+
+from{
+    opacity:0;
+    transform:translateY(30px);
+}
+
+to{
+    opacity:1;
+    transform:translateY(0);
+}
+
+}
+
+
+section h2{
+    margin-bottom:30px;
+    font-size:35px;
+}
+
+
+.cards .card:hover{
+
+box-shadow:0 0 25px #00f7ff;
+
+}
